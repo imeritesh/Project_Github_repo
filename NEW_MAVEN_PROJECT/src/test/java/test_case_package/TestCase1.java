@@ -22,6 +22,7 @@ public class TestCase1 {
 		
 		homepage=new HomePage(driver);
 		homepage.clickOnMyAccountDropdownMenu();
+		homepage.getListOfOptionsInsideMyAccountDropdown();
 		
 	}
 }
